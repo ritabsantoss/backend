@@ -55,60 +55,75 @@
     <div class="container-fluid">
         <div class="row">
             <!-- Sidebar -->
-            <aside>
+            <!-- Sidebar -->
+            <aside class="col-md-3 col-lg-2 bg-secondary text-white p-3 min-vh-100">
                 <h4>Menu</h4>
                 <nav>
-                    <a href="lista.html"><i class="fas fa-users"></i> &ensp; Clientes</a>
-                    <a href="../agendamento/agendamento.html"><i class="fas fa-calendar-alt"></i> &ensp;Agendamento de
+                    <a href="lista.html" class="nav-link text-white px-0 mb-2 d-block"><i
+                            class="fas fa-users"></i> Clientes</a>
+                    <a href="../agendamento/agendamento.html" class="nav-link text-white px-0 mb-2 d-block"><i
+                            class="fas fa-calendar-alt"></i> Agendamento de
                         treinos</a>
-                    <a href="../plano_treino/plano_treino.html"><i class="fas fa-dumbbell"></i> &ensp;Planos de
+                    <a href="../plano_treino/plano_treino.html" class="nav-link text-white px-0 mb-2 d-block"><i
+                            class="fas fa-dumbbell"></i> Planos de
                         Treino</a>
-                    <a href="../equipamentos/equipamentos.html"><i class="fas fa-cogs"></i>
-                        &ensp;Equipamentos</a>
-                    <a href="../produtos_servicos/produtos_servicos.html"><i class="fas fa-box-open"></i>&ensp;Produtos
-                        e
+                    <a href="../equipamentos/equipamentos.html" class="nav-link text-white px-0 mb-2 d-block"><i
+                            class="fas fa-cogs"></i>
+                        Equipamentos</a>
+                    <a href="../produtos_servicos/produtos_servicos.html"
+                        class="nav-link text-white px-0 mb-2 d-block"><i class="fas fa-box-open"></i> Produtos e
                         Serviços</a>
                 </nav>
             </aside>
             <!-- Conteúdo Principal -->
-            <div>
-                <div>
-                    <h2><strong><i class="fa-solid fa-address-book"></i> Listagem de Clientes </strong></h2> <a
-                        href="novo.html"><i class="fa-solid fa-plus me-2"></i> Novo cliente</a>
+            <div class="col-md-9 col-lg-10 p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h2 class="mb-0">
+                        <i class="fa-solid fa-address-book me-2"></i>
+                        <strong>Listagem de Clientes</strong>
+                    </h2>
+                    <a href="novoB.html" class="btn btn-success">
+                        <i class="fa-solid fa-plus me-1"></i> Novo cliente
+                    </a>
                 </div>
-                <br>
                 <hr>
-                <p>Não existem clientes registados.</p>
-                <table>
-                    <thead>
-                        <tr>
-                            <th>Nome</th>
-                            <th>Sexo</th>
-                            <th>Data nascimento</th>
-                            <th>Email</th>
-                            <th>Telefone</th>
-                            <th>Sistema de Saúde</th>
-                            <th></th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>[Nome Cliente]</td>
-                            <td>[Sexo]</td>
-                            <td>[data_Nasc]</td>
-                            <td>[email]</td>
-                            <td>[Telefone]</td>
-                            <td>[sistema_saude]</td>
-                            <td>
-                                <a href="detalhes.html"><i class="fa-solid fa-eye me-2"></i> Consultar</a>
-                                <span>|</span>
-                                <a href="editar.html"><i class="fa-regular fa-pen-to-square me-2"></i> Editar</a>
-                                <span>|</span>
-                                <a href="apagar.html"><i class="fa-solid fa-trash-can me-2"></i> Eliminar</a>
-                            </td>
-                        </tr>
-                    </tbody>
-                </table>
+                <p class="text-muted">Não existem clientes registados.</p>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Nome</th>
+                                <th>Sexo</th>
+                                <th>Data nascimento</th>
+                                <th>Email</th>
+                                <th>Telefone</th>
+                                <th>Sistema de Saúde</th>
+                                <th class="text-center">Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>[Nome Cliente]</td>
+                                <td>[Sexo]</td>
+                                <td>[data_Nasc]</td>
+                                <td>[email]</td>
+                                <td>[Telefone]</td>
+                                <td>[sistema_saude]</td>
+                                <td class="text-center">
+                                    <a href="detalhesB.html" class="btn btn-sm btn-outline-primary me-1"> <i
+                                            class="fa-solid fa-eye"></i>
+                                    </a>
+                                    <a href="editarB.html" class="btn btn-sm btn-outline-warning me-1"> <i
+                                            class="fa-regular fa-pen-to-square"></i>
+                                    </a>
+                                    <a href="apagarB.html" class="btn btn-sm btn-outline-danger">
+                                        <i class="fa-solid fa-trash-can"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </div>
 
         </div>
